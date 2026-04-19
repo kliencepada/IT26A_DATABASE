@@ -1,4 +1,4 @@
-package     Final_Project_Jireh;
+package     final_project_jireh;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
