@@ -23,6 +23,8 @@ public class LogIn_Page extends javax.swing.JFrame {
      */
     public LogIn_Page() {
         initComponents();
+        this.setLocationRelativeTo(null);
+       
     }
 
     /**
@@ -34,7 +36,6 @@ public class LogIn_Page extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jPanel1 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
         username_lgn = new javax.swing.JTextField();
@@ -42,81 +43,131 @@ public class LogIn_Page extends javax.swing.JFrame {
         jLabel3 = new javax.swing.JLabel();
         signup_loginpage = new javax.swing.JButton();
         login_loginpage = new javax.swing.JButton();
+        checkpasslgn = new javax.swing.JCheckBox();
+        jLabel4 = new javax.swing.JLabel();
+        jPanel1 = new javax.swing.JPanel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setPreferredSize(new java.awt.Dimension(605, 420));
 
-        jPanel1.setBackground(new java.awt.Color(204, 255, 204));
+        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(51, 51, 51));
+        jLabel1.setText("USERNAME");
+        jLabel1.setFocusable(false);
+
+        jLabel2.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel2.setText("PASSWORD");
+        jLabel2.setFocusable(false);
+
+        username_lgn.setToolTipText("Enter your registered username.");
+        username_lgn.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(204, 204, 204)));
+        username_lgn.setPreferredSize(new java.awt.Dimension(64, 25));
+
+        password_lgn.setToolTipText("Don't share your password with anyone.");
+        password_lgn.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(204, 204, 204)));
+        password_lgn.setPreferredSize(new java.awt.Dimension(64, 25));
+        password_lgn.addActionListener(this::password_lgnActionPerformed);
+
+        jLabel3.setText("Don't have any account?");
+        jLabel3.setFocusable(false);
+
+        signup_loginpage.setBackground(new java.awt.Color(102, 255, 255));
+        signup_loginpage.setFont(new java.awt.Font("Segoe UI", 3, 12)); // NOI18N
+        signup_loginpage.setText("SIGN UP");
+        signup_loginpage.setToolTipText("Join the community! Register now.");
+        signup_loginpage.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        signup_loginpage.addActionListener(this::signup_loginpageActionPerformed);
+
+        login_loginpage.setBackground(new java.awt.Color(0, 102, 204));
+        login_loginpage.setFont(new java.awt.Font("Segoe UI", 3, 12)); // NOI18N
+        login_loginpage.setForeground(new java.awt.Color(255, 255, 255));
+        login_loginpage.setText("LOGIN");
+        login_loginpage.setToolTipText("Click here to Log In!");
+        login_loginpage.setBorder(null);
+        login_loginpage.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        login_loginpage.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseEntered(java.awt.event.MouseEvent evt) {
+                LoginEntered(evt);
+            }
+            public void mouseExited(java.awt.event.MouseEvent evt) {
+                LoinExcited(evt);
+            }
+        });
+        login_loginpage.addActionListener(this::login_loginpageActionPerformed);
+
+        checkpasslgn.setText("Show Password");
+        checkpasslgn.addActionListener(this::checkpasslgnActionPerformed);
+
+        jLabel4.setFont(new java.awt.Font("Sitka Text", 3, 24)); // NOI18N
+        jLabel4.setText("LOG IN");
+
+        jPanel1.setBackground(new java.awt.Color(102, 102, 255));
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
         jPanel1Layout.setHorizontalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 200, Short.MAX_VALUE)
+            .addGap(0, 230, Short.MAX_VALUE)
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGap(0, 0, Short.MAX_VALUE)
         );
 
-        jLabel1.setText("username:");
-
-        jLabel2.setText("password:");
-
-        jLabel3.setText("Don't have any accout?");
-
-        signup_loginpage.setText("SIGN UP");
-        signup_loginpage.addActionListener(this::signup_loginpageActionPerformed);
-
-        login_loginpage.setText("LOGIN");
-        login_loginpage.addActionListener(this::login_loginpageActionPerformed);
-
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
                 .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(18, 18, 18)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                            .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(username_lgn)
-                            .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(password_lgn, javax.swing.GroupLayout.DEFAULT_SIZE, 214, Short.MAX_VALUE))
-                        .addGap(0, 0, Short.MAX_VALUE))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(jLabel3)
-                        .addGap(0, 0, Short.MAX_VALUE))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 90, Short.MAX_VALUE)
-                        .addComponent(signup_loginpage)
-                        .addGap(86, 86, 86))
+                        .addGap(51, 51, 51)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                                    .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(checkpasslgn))
+                                .addComponent(password_lgn, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                .addComponent(login_loginpage, javax.swing.GroupLayout.PREFERRED_SIZE, 269, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(username_lgn, javax.swing.GroupLayout.PREFERRED_SIZE, 268, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addGroup(layout.createSequentialGroup()
+                                .addGap(96, 96, 96)
+                                .addComponent(signup_loginpage))
+                            .addGroup(layout.createSequentialGroup()
+                                .addGap(75, 75, 75)
+                                .addComponent(jLabel3))))
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(87, 87, 87)
-                        .addComponent(login_loginpage)
-                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
+                        .addGap(81, 81, 81)
+                        .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 111, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(65, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
             .addGroup(layout.createSequentialGroup()
-                .addGap(89, 89, 89)
+                .addGap(32, 32, 32)
+                .addComponent(jLabel4)
+                .addGap(48, 48, 48)
                 .addComponent(jLabel1)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(username_lgn, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel2)
+                .addGap(28, 28, 28)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel2)
+                    .addComponent(checkpasslgn))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(password_lgn, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
-                .addComponent(login_loginpage)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 62, Short.MAX_VALUE)
+                .addComponent(login_loginpage, javax.swing.GroupLayout.PREFERRED_SIZE, 24, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 40, Short.MAX_VALUE)
                 .addComponent(jLabel3)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(signup_loginpage)
-                .addGap(63, 63, 63))
+                .addGap(30, 30, 30))
+            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
 
         pack();
@@ -168,6 +219,31 @@ public class LogIn_Page extends javax.swing.JFrame {
     // TODO add your handling code here:
     }//GEN-LAST:event_signup_loginpageActionPerformed
 
+    private void checkpasslgnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_checkpasslgnActionPerformed
+    if (checkpasslgn.isSelected()) {
+        // Ipakita ang password (it set sa 0 ang echo char)
+        password_lgn.setEchoChar((char)0);
+    } else {
+        // Itago pag-usab (ibalik sa asterisk/tuldok)
+        password_lgn.setEchoChar('*');
+    }
+    // TODO add your handling code here:
+    }//GEN-LAST:event_checkpasslgnActionPerformed
+
+    private void password_lgnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_password_lgnActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_password_lgnActionPerformed
+
+    private void LoginEntered(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_LoginEntered
+        login_loginpage.setBackground(new java.awt.Color(51, 153, 255));
+    // TODO add your handling code here:
+    }//GEN-LAST:event_LoginEntered
+
+    private void LoinExcited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_LoinExcited
+        login_loginpage.setBackground(new java.awt.Color(0, 102, 204));
+        // TODO add your handling code here:
+    }//GEN-LAST:event_LoinExcited
+
     /**
      * @param args the command line arguments
      */
@@ -194,9 +270,11 @@ public class LogIn_Page extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JCheckBox checkpasslgn;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JButton login_loginpage;
     private javax.swing.JPasswordField password_lgn;

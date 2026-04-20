@@ -14,7 +14,7 @@ public class DBConnection {
             Class.forName("com.mysql.cj.jdbc.Driver");
             
             // 2. I-set ang connection details (user_db ang database name nimo sa CMD)
-            String url = "jdbc:mysql://localhost:3306/user_db";
+            String url = "jdbc:mysql://localhost:3306/klien";
             String user = "root";
             String pass = ""; // Default sa XAMPP
             
